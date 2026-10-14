@@ -1,51 +1,44 @@
-
 # Lights-Out
 
-A first-person survival horror prototype built with Unity and C#.
+A first-person survival-horror prototype built with **Unity and C#**.
 
 ## Overview
 
-The player explores a dark house, searches for a hidden key, unlocks the basement and activates a generator to restore power while being hunted by an enemy.
+Explore a dark house, search for a hidden key, unlock the basement and activate a generator to restore power while an enemy hunts the player. The prototype combines exploration, simple progression gates and enemy pressure.
 
 ## Features
 
-- First-person exploration.
-- Flashlight system.
-- Key and locked-door progression.
-- Enemy AI prototype.
-- Game-over and restart flow.
-- Atmosphere built with lighting, sound and post-processing.
-- NavMesh-based enemy movement.
+- First-person exploration
+- Flashlight mechanics
+- Key and locked-door progression
+- Enemy AI prototype with NavMesh-based movement
+- Game-over and restart flow
+- Lighting, audio and post-processing for atmosphere
 
 ## Technical Focus
 
-- Unity
-- C#
-- NavMesh / enemy AI
-- Player interaction
-- Scene transitions
+- Unity and C#
+- Navigation and enemy behaviour
+- Player interaction systems
+- Scene transitions and gameplay states
 - Audio and visual effects
-- Gameplay state management
-
-## Development Status
-
-The project is a gameplay prototype rather than a commercial release. The core exploration loop, progression mechanics and enemy behaviour are implemented, with room for further polish and additional puzzles.
 
 ## Run Locally
 
-1. Clone the repository.
-2. Open the project with the appropriate Unity editor.
-3. Open the main scene.
-4. Press **Play**.
+1. Install a compatible Unity Editor version.
+2. Clone the repository:
+   ```bash
+   git clone https://github.com/MihailKanev01/Lights-Out.git
+   ```
+3. Open the project in Unity.
+4. Open the main gameplay scene and press **Play**.
 
-## Controls
+The exact Unity version can be checked in the project's `ProjectSettings/ProjectVersion.txt`.
 
-Use the in-game controls to explore the environment, operate the flashlight and interact with progression objects.
+## Project Status
 
-## License
+A gameplay prototype rather than a commercial release. The core exploration loop, progression mechanics and enemy behaviour are implemented, with scope for additional puzzles and polish.
 
-See [LICENSE](LICENSE).
+## Third-Party Assets
 
-## Acknowledgements
-
-Some project assets were sourced from the Unity Asset Store and other learning resources.
+Some project assets were sourced from the Unity Asset Store and other learning resources. Review the relevant licences and attribution conditions before redistributing a build.
